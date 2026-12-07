@@ -44,11 +44,6 @@ Event B; submission of the task to the Model Interface occurs after either event
 Event C occurs after the Model Interface (Structural Engineer) has generated a response. Depending on the task, the response can be a task solution instruction leading to triggering of event D, or structural analysis report details, triggering event F. The structural analysis details are expected in html format. Event G is triggered after the PDF Generator has parsed the html report. This event causes a printable report to be displayed in the report display area of the user interface.
 </p>
   
-## Contributors
-
-- [Ssegawa Patrick](https://github.com/pscholar) - Research & Development
-- Orris Ceaser - Research & Development
-
 ## Credits
 
 <p align="justify">
